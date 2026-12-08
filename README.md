@@ -110,6 +110,7 @@
 | [1882-process-tasks-using-servers](https://github.com/prashantsinghjadaun/ByteSized/tree/master/1882-process-tasks-using-servers) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/prashantsinghjadaun/ByteSized/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/prashantsinghjadaun/ByteSized/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2256-minimum-average-difference](https://github.com/prashantsinghjadaun/ByteSized/tree/master/2256-minimum-average-difference) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/prashantsinghjadaun/ByteSized/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2540-minimum-common-value](https://github.com/prashantsinghjadaun/ByteSized/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/prashantsinghjadaun/ByteSized/tree/master/2553-separate-the-digits-in-an-array) |
@@ -234,6 +235,7 @@
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/prashantsinghjadaun/ByteSized/tree/master/0713-subarray-product-less-than-k) |
 | [1480-running-sum-of-1d-array](https://github.com/prashantsinghjadaun/ByteSized/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/prashantsinghjadaun/ByteSized/tree/master/2256-minimum-average-difference) |
 ## Graph Theory
 |  |
 | ------- |
