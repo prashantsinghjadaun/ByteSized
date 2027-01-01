@@ -186,6 +186,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prashantsinghjadaun/ByteSized/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/prashantsinghjadaun/ByteSized/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/prashantsinghjadaun/ByteSized/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/prashantsinghjadaun/ByteSized/tree/master/0713-subarray-product-less-than-k) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/prashantsinghjadaun/ByteSized/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/prashantsinghjadaun/ByteSized/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -329,4 +330,8 @@
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/prashantsinghjadaun/ByteSized/tree/master/2029-stone-game-ix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/prashantsinghjadaun/ByteSized/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
